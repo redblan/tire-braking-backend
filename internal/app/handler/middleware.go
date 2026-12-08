@@ -58,7 +58,7 @@ func (h *Handler) OptionalAuth(ctx *gin.Context) {
 }
 
 // CORS — разрешает запросы с другого источника: нативное приложение Tauri обращается к API
-// напрямую по IP компьютера в локальной сети, а не через прокси фронтенда
+// через прокси фронтенда по IP компьютера в локальной сети, его источник отличается от адреса прокси
 func CORS(ctx *gin.Context) {
 	ctx.Header("Access-Control-Allow-Origin", "*")
 	ctx.Header("Access-Control-Allow-Headers", "Content-Type, Authorization, Accept, Origin")
